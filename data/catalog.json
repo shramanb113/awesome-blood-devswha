@@ -2149,6 +2149,18 @@
       "stars_delta": 0
     },
     {
+      "name": "tfscan-blood",
+      "slug": "shramanb113/tfscan-blood",
+      "category": "cli-tui",
+      "description": "Checkov-compatible scanner for AWS Terraform with 375 checks ported, kept off the network by its Blood capability list.",
+      "stars": 1,
+      "homepage": "",
+      "license": "Apache-2.0",
+      "archived": false,
+      "toolchain": "0.0.26",
+      "stars_delta": 0
+    },
+    {
       "name": "blood-fmt",
       "slug": "uhvesta/blood-fmt",
       "category": "editors-packaging",

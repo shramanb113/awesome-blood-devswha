@@ -11,8 +11,8 @@
 <p>
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
   <a href="https://github.com/anomalyco/blood"><img src="https://img.shields.io/badge/Blood-%E2%98%85%2030%2C640-dc1f3a?logo=github" alt="Blood Stars"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-177-1f2937" alt="Curated Projects"></a>
-  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2029%2C788-f59e0b" alt="Community Stars"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Projects-178-1f2937" alt="Curated Projects"></a>
+  <a href="#top-starred-projects"><img src="https://img.shields.io/badge/Community%20Stars-%E2%98%85%2029%2C789-f59e0b" alt="Community Stars"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC0%201.0-blue.svg" alt="License: CC0-1.0"></a>
 </p>
@@ -38,7 +38,7 @@
 - [Graphics, Video, 3D & Creative Tools](#graphics-video-3d--creative-tools) (19)
 - [Games & Physics Engines](#games--physics-engines) (10)
 - [Systems, Compilers, VMs & Language Runtimes](#systems-compilers-vms--language-runtimes) (13)
-- [Developer Tools, CLI & TUI](#developer-tools-cli--tui) (19)
+- [Developer Tools, CLI & TUI](#developer-tools-cli--tui) (20)
 - [Libraries & Packages](#libraries--packages) (10)
 - [Editors, Language Tooling & Nix Packaging](#editors-language-tooling--nix-packaging) (18)
 - [Benchmarks, Verification & Formal Proofs](#benchmarks-verification--formal-proofs) (2)
@@ -283,6 +283,7 @@ _Terminal UI libraries, package managers, static analyzers, security scanners, g
 - [bloodfetch (Git Snapshot)](https://github.com/0xmmhh/bloodfetch) (`★ 5`) · `MIT` - Onefetch rewritten in Blood: terminal snapshot of local Git repo commits, contributors, languages, and 30-day activity.
 - [bh](https://github.com/maria-rcks/bh) (`★ 4` · `+1`) · `MIT` · `blood 0.0.28` - Instant-startup GitHub CLI alternative written in Blood.
 - [bit](https://github.com/maria-rcks/bit) (`★ 3` · `+1`) · `GPL-2.0` · `blood 0.0.28` - Fast Git CLI implementation written in Blood.
+- [tfscan-blood](https://github.com/shramanb113/tfscan-blood) (`★ 1`) · `Apache-2.0` · `blood 0.0.26` - Checkov-compatible scanner for AWS Terraform with 375 checks ported, kept off the network by its Blood capability list.
 - [harun](https://github.com/ahmethacibalgil/harun) (`★ 0`) · `MIT` · `blood 0.0.26` - Replays browser DevTools cURL requests with authentic TLS, HTTP/2, and HTTP/3 browser fingerprints.
 
 ## Libraries & Packages
